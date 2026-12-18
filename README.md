@@ -16,3 +16,5 @@ sqlite3 hospital.db < queries/03_aggregation.sql
 4. subqueries + ctes - correlated subqueries, exists, chained and recursive ctes
 5. window functions - rank, running totals, lag, moving averages, ntile
 6. views + updates - views, transactions, upserts, deletes
+7. practice problems - interview style questions
+8. indexes + query plans - EXPLAIN QUERY PLAN before/after composite, covering and partial indexes
